@@ -60,7 +60,7 @@ These are the prefilled examples in the app, verified by the automated tests:
 
 ## Screenshot or demo
 
-Live demo: https://ahmedsaeedofficial01.github.io/javascript-business-calculator/ The app can be previewed locally by opening `index.html` in a browser.
+No screenshot is included yet. A live demo link will be added after deployment is approved and verified. The app can be previewed locally by opening `index.html` in a browser.
 
 ## Installation or setup
 
@@ -131,4 +131,4 @@ Developed with AI assistance. Ahmed defined the requirements and the business fo
 
 ## License
 
-No license has been selected yet.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
