@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Business Calculator by Ahmed Saeed — profit, margin, revenue, cost, percentage, discount and break-even calculators.">
+  <title>JavaScript Business Calculator | Ahmed Saeed</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="monogram" aria-hidden="true">AS</span>
+      <span>Ahmed Saeed</span>
+    </a>
+    <nav aria-label="Calculator navigation">
+      <a href="#profit-loss">Profit &amp; Loss</a>
+      <a href="#margin">Margin</a>
+      <a href="#revenue">Revenue</a>
+      <a href="#cost">Cost</a>
+      <a href="#percentage">Percentage</a>
+      <a href="#discount">Discount</a>
+      <a href="#break-even">Break-Even</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">HTML · CSS · JavaScript</p>
+      <h1>Business Calculator</h1>
+      <p class="lead">
+        Seven practical calculators for business students and small businesses.
+        Each one shows its formula and starts with a worked example — change the
+        numbers to your own. All money results are shown in PKR.
+      </p>
+    </section>
+
+    <!-- 1. Profit & Loss -->
+    <section id="profit-loss" class="card">
+      <h2>1. Profit &amp; Loss</h2>
+      <p class="formula">Formula: Profit = Revenue − Total Cost</p>
+      <p class="example">Example: revenue PKR 500,000 and costs PKR 350,000 give a profit of PKR 150,000.</p>
+      <div class="fields">
+        <label for="pl-revenue">Revenue (PKR)</label>
+        <input id="pl-revenue" type="number" min="0" step="any" value="500000">
+        <label for="pl-cost">Total cost (PKR)</label>
+        <input id="pl-cost" type="number" min="0" step="any" value="350000">
+      </div>
+      <button type="button" id="btn-profit-loss">Calculate profit</button>
+      <p class="result" id="pl-result" aria-live="polite"></p>
+    </section>
+
+    <!-- 2. Profit Margin -->
+    <section id="margin" class="card">
+      <h2>2. Profit Margin</h2>
+      <p class="formula">Formula: Margin % = (Profit ÷ Revenue) × 100</p>
+      <p class="example">Example: revenue PKR 200,000 and costs PKR 150,000 give a 25% margin.</p>
+      <div class="fields">
+        <label for="pm-revenue">Revenue (PKR)</label>
+        <input id="pm-revenue" type="number" min="0" step="any" value="200000">
+        <label for="pm-cost">Total cost (PKR)</label>
+        <input id="pm-cost" type="number" min="0" step="any" value="150000">
+      </div>
+      <button type="button" id="btn-margin">Calculate margin</button>
+      <p class="result" id="pm-result" aria-live="polite"></p>
+    </section>
+
+    <!-- 3. Revenue -->
+    <section id="revenue" class="card">
+      <h2>3. Revenue</h2>
+      <p class="formula">Formula: Revenue = Price per unit × Units sold</p>
+      <p class="example">Example: 120 units at PKR 2,500 each give revenue of PKR 300,000.</p>
+      <div class="fields">
+        <label for="rv-price">Price per unit (PKR)</label>
+        <input id="rv-price" type="number" min="0" step="any" value="2500">
+        <label for="rv-units">Units sold</label>
+        <input id="rv-units" type="number" min="0" step="any" value="120">
+      </div>
+      <button type="button" id="btn-revenue">Calculate revenue</button>
+      <p class="result" id="rv-result" aria-live="polite"></p>
+    </section>
+
+    <!-- 4. Total Cost -->
+    <section id="cost" class="card">
+      <h2>4. Total Cost</h2>
+      <p class="formula">Formula: Total Cost = Fixed Costs + (Variable Cost per unit × Units)</p>
+      <p class="example">Example: fixed costs PKR 80,000 plus PKR 400 per unit for 500 units give a total cost of PKR 280,000.</p>
+      <div class="fields">
+        <label for="tc-fixed">Fixed costs (PKR)</label>
+        <input id="tc-fixed" type="number" min="0" step="any" value="80000">
+        <label for="tc-variable">Variable cost per unit (PKR)</label>
+        <input id="tc-variable" type="number" min="0" step="any" value="400">
+        <label for="tc-units">Units</label>
+        <input id="tc-units" type="number" min="0" step="any" value="500">
+      </div>
+      <button type="button" id="btn-cost">Calculate total cost</button>
+      <p class="result" id="tc-result" aria-live="polite"></p>
+    </section>
+
+    <!-- 5. Percentage -->
+    <section id="percentage" class="card">
+      <h2>5. Percentage</h2>
+
+      <h3>What percent is A of B?</h3>
+      <p class="formula">Formula: Percent = (A ÷ B) × 100</p>
+      <p class="example">Example: 45 out of 180 is 25%.</p>
+      <div class="fields">
+        <label for="pc-part">Value A</label>
+        <input id="pc-part" type="number" step="any" value="45">
+        <label for="pc-whole">Value B</label>
+        <input id="pc-whole" type="number" step="any" value="180">
+      </div>
+      <button type="button" id="btn-percent-of">Calculate percent</button>
+      <p class="result" id="pc-result" aria-live="polite"></p>
+
+      <h3>Percentage change</h3>
+      <p class="formula">Formula: Change % = ((New − Old) ÷ Old) × 100</p>
+      <p class="example">Example: sales growing from PKR 80,000 to PKR 100,000 is a +25% change.</p>
+      <div class="fields">
+        <label for="ch-old">Old value (PKR)</label>
+        <input id="ch-old" type="number" step="any" value="80000">
+        <label for="ch-new">New value (PKR)</label>
+        <input id="ch-new" type="number" step="any" value="100000">
+      </div>
+      <button type="button" id="btn-percent-change">Calculate change</button>
+      <p class="result" id="ch-result" aria-live="polite"></p>
+    </section>
+
+    <!-- 6. Discount -->
+    <section id="discount" class="card">
+      <h2>6. Discount</h2>
+      <p class="formula">Formula: Final Price = Original Price − (Original Price × Discount % ÷ 100)</p>
+      <p class="example">Example: 20% off PKR 10,000 saves PKR 2,000 and the final price is PKR 8,000.</p>
+      <div class="fields">
+        <label for="dc-price">Original price (PKR)</label>
+        <input id="dc-price" type="number" min="0" step="any" value="10000">
+        <label for="dc-percent">Discount (%)</label>
+        <input id="dc-percent" type="number" min="0" max="100" step="any" value="20">
+      </div>
+      <button type="button" id="btn-discount">Calculate discount</button>
+      <p class="result" id="dc-result" aria-live="polite"></p>
+    </section>
+
+    <!-- 7. Break-Even -->
+    <section id="break-even" class="card">
+      <h2>7. Break-Even Point</h2>
+      <p class="formula">Formula: Break-even units = Fixed Costs ÷ (Price − Variable Cost per unit)</p>
+      <p class="example">
+        Example: fixed costs PKR 120,000, price PKR 1,000 and variable cost PKR 600
+        per unit mean each sale contributes PKR 400, so 300 units must be sold to break even.
+      </p>
+      <div class="fields">
+        <label for="be-fixed">Fixed costs (PKR)</label>
+        <input id="be-fixed" type="number" min="0" step="any" value="120000">
+        <label for="be-price">Price per unit (PKR)</label>
+        <input id="be-price" type="number" min="0" step="any" value="1000">
+        <label for="be-variable">Variable cost per unit (PKR)</label>
+        <input id="be-variable" type="number" min="0" step="any" value="600">
+      </div>
+      <button type="button" id="btn-break-even">Calculate break-even</button>
+      <p class="result" id="be-result" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Built by Ahmed Saeed, BBA student at PMAS-AAUR ·
+      <a href="https://github.com/ahmedsaeedofficial01">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/ahmedsaeedofficial01">LinkedIn</a>
+    </p>
+  </footer>
+
+  <!-- calculators.js must load first: app.js uses its functions. -->
+  <script src="js/calculators.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

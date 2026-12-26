@@ -1,0 +1,14 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Node (tests use only the built-in runner, but ignore deps if added later)
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
