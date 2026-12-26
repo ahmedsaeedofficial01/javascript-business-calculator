@@ -2,6 +2,8 @@
 
 A clean, responsive web app with seven practical business calculators, built with plain HTML, CSS and JavaScript — no frameworks and no external assets. By Ahmed Saeed, a BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR) learning JavaScript through real projects.
 
+**Live demo:** https://ahmedsaeedofficial01.github.io/javascript-business-calculator/
+
 ## Overview
 
 Business students and small businesses repeat the same calculations again and again: profit, margin, revenue, cost, percentages, discounts and break-even. This app puts them in one page. Every calculator shows its formula, starts with a worked example, validates the inputs with friendly error messages, and formats money results in PKR.
@@ -58,9 +60,11 @@ These are the prefilled examples in the app, verified by the automated tests:
 - JavaScript (plain, no frameworks)
 - Node.js built-in test runner for automated tests (development only)
 
-## Screenshot or demo
+## Screenshot
 
-Live demo: https://ahmedsaeedofficial01.github.io/javascript-business-calculator/ The app can be previewed locally by opening `index.html` in a browser.
+![JavaScript Business Calculator interface](assets/calculator.png)
+
+The app can also be previewed locally by opening `index.html` in a browser, or used directly via the [live demo](https://ahmedsaeedofficial01.github.io/javascript-business-calculator/).
 
 ## Installation or setup
 
@@ -83,6 +87,24 @@ To run the automated tests (Node.js required, no packages to install):
 node --test
 ```
 
+## Tests
+
+The calculation logic is covered by 21 automated tests using Node's built-in test runner (no packages to install):
+
+```bash
+node --test
+```
+
+Actual test output (26 December 2026, Node 24):
+
+```text
+ℹ tests 21
+ℹ pass 21
+ℹ fail 0
+```
+
+The same suite runs automatically on every push via GitHub Actions.
+
 ## How to use
 
 1. Choose a calculator from the top navigation or scroll to it.
@@ -102,7 +124,11 @@ javascript-business-calculator/
 │   └── app.js              Connects the page inputs/buttons to the functions
 ├── tests/
 │   └── calculators.test.js Automated tests (Node built-in test runner)
+├── assets/
+│   └── calculator.png      Interface screenshot
+├── .github/workflows/tests.yml  CI: runs the Node test suite
 ├── README.md
+├── LICENSE
 └── .gitignore
 ```
 
