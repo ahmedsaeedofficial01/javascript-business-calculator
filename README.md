@@ -125,6 +125,10 @@ The calculation functions in `js/calculators.js` do not touch the page, so the e
 - Inputs are not saved between visits
 - Future ideas: EMI/loan calculator, markup vs margin comparison, charts, and a dark-mode toggle
 
+## Screenshot or demo
+
+Live demo: https://ahmedsaeedofficial01.github.io/javascript-business-calculator/
+
 ## AI assistance disclosure
 
 Developed with AI assistance. Ahmed defined the requirements and the business formulas, and the implementation was reviewed and tested against known example values. The code is commented in plain language so each function can be explained and maintained.
