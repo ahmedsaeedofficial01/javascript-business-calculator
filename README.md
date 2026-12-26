@@ -60,7 +60,7 @@ These are the prefilled examples in the app, verified by the automated tests:
 
 ## Screenshot or demo
 
-No screenshot is included yet. A live demo link will be added after deployment is approved and verified. The app can be previewed locally by opening `index.html` in a browser.
+Live demo: https://ahmedsaeedofficial01.github.io/javascript-business-calculator/ The app can be previewed locally by opening `index.html` in a browser.
 
 ## Installation or setup
 
@@ -124,10 +124,6 @@ The calculation functions in `js/calculators.js` do not touch the page, so the e
 - No tax, interest, loan or currency-conversion calculators yet
 - Inputs are not saved between visits
 - Future ideas: EMI/loan calculator, markup vs margin comparison, charts, and a dark-mode toggle
-
-## Screenshot or demo
-
-Live demo: https://ahmedsaeedofficial01.github.io/javascript-business-calculator/
 
 ## AI assistance disclosure
 
