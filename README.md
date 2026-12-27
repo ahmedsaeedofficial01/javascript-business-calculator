@@ -1,5 +1,7 @@
 # JavaScript Business Calculator
 
+[![Tests](https://github.com/ahmedsaeedofficial01/javascript-business-calculator/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmedsaeedofficial01/javascript-business-calculator/actions/workflows/tests.yml)
+
 A clean, responsive web app with seven practical business calculators, built with plain HTML, CSS and JavaScript — no frameworks and no external assets. By Ahmed Saeed, a BBA student at Pir Mehr Ali Shah Arid Agriculture University Rawalpindi (PMAS-AAUR) learning JavaScript through real projects.
 
 **Live demo:** https://ahmedsaeedofficial01.github.io/javascript-business-calculator/
@@ -24,6 +26,18 @@ Manual business calculations are slow and easy to get wrong, especially break-ev
 - Input validation: empty fields, negative values where invalid, division by zero, discount outside 0–100%, and impossible break-even all produce clear error messages
 - Accessible labelled inputs, keyboard friendly, mobile responsive
 - Calculation logic is separated into pure functions and covered by automated tests
+
+## Business use of each calculator
+
+| Calculator | Typical business use |
+| --- | --- |
+| Profit & Loss | Checking whether a product line or month actually made money |
+| Profit Margin | Comparing profitability between products with different prices |
+| Revenue | Estimating sales value from price and expected units |
+| Total Cost | Budgeting fixed overheads plus per-unit production cost |
+| Percentage | Working out growth, shrinkage or a share of a total |
+| Discount | Pricing a promotion and seeing the final selling price |
+| Break-Even | Finding how many units must be sold before costs are covered |
 
 ## Formulas
 
